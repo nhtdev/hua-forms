@@ -1,7 +1,7 @@
 {
 	"require" : {
 		"paquettg/php-html-parser" : "^1.7",
-		"phpunit/phpunit": "^8.4"
+		"phpunit/phpunit": "^12.5"
 	},
 	"autoload" : {
 		"psr-0" : {
